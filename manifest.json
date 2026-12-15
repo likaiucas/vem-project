@@ -1632,7 +1632,8 @@
       "sha256": "6b6056d18d24028030a5c2bae59229202e143b3e769d2b038566c5ebefc92cae",
       "size": 6322278,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/6b6056d18d24028030a5c2ba-60.jpg"
     },
     {
       "site": "brussels",
@@ -1642,7 +1643,8 @@
       "sha256": "ddd5905ba4ce4a2d15d39d6ab8bb60ac8a9d487d331c320a4cc2f007ef48670d",
       "size": 494394,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/ddd5905ba4ce4a2d15d39d6a-60.jpg"
     },
     {
       "site": "brussels",
@@ -1682,7 +1684,8 @@
       "sha256": "60ffbc241bf4ffb7f089f8d9d90a8aab6c4ab0e8dd3b29e5e0f111e12a63fbae",
       "size": 5866134,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/60ffbc241bf4ffb7f089f8d9-60.jpg"
     },
     {
       "site": "brussels",
@@ -1692,7 +1695,8 @@
       "sha256": "ddd5905ba4ce4a2d15d39d6ab8bb60ac8a9d487d331c320a4cc2f007ef48670d",
       "size": 494394,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/ddd5905ba4ce4a2d15d39d6a-60.jpg"
     },
     {
       "site": "brussels",
@@ -1774,7 +1778,8 @@
       "sha256": "beac80e83a30ae2f64f99df391db42dbfac4174eca3a2a2180d25a6fb59d38a7",
       "size": 4545964,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/beac80e83a30ae2f64f99df3-60.jpg"
     },
     {
       "site": "liege",
@@ -1784,7 +1789,8 @@
       "sha256": "caeb79a05598098f9da04e1b9c6f0f94eaf69bcec6850e5ddcf711b266295889",
       "size": 193843,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/caeb79a05598098f9da04e1b-60.jpg"
     },
     {
       "site": "liege",
@@ -1964,7 +1970,9 @@
           "pair": [
             33,
             32
-          ]
+          ],
+          "photos": [],
+          "baseline": false
         }
       ]
     },
@@ -1980,14 +1988,20 @@
           "pair": [
             14,
             13
-          ]
+          ],
+          "photos": [],
+          "baseline": true
         },
         {
           "label": "Run B",
           "pair": [
             109,
             108
-          ]
+          ],
+          "photos": [
+            106
+          ],
+          "baseline": false
         }
       ]
     },
@@ -2003,14 +2017,18 @@
           "pair": [
             125,
             124
-          ]
+          ],
+          "photos": [],
+          "baseline": false
         },
         {
           "label": "Run A",
           "pair": [
             69,
             68
-          ]
+          ],
+          "photos": [],
+          "baseline": false
         }
       ]
     },
@@ -2026,14 +2044,20 @@
           "pair": [
             155,
             148
-          ]
+          ],
+          "photos": [],
+          "baseline": true
         },
         {
           "label": "Run B",
           "pair": [
             119,
             118
-          ]
+          ],
+          "photos": [
+            121
+          ],
+          "baseline": false
         }
       ]
     },
@@ -2049,7 +2073,20 @@
           "pair": [
             182,
             181
-          ]
+          ],
+          "photos": [
+            180
+          ],
+          "baseline": false
+        },
+        {
+          "label": "Original",
+          "pair": [
+            176,
+            175
+          ],
+          "photos": [],
+          "baseline": true
         }
       ]
     },
@@ -2061,11 +2098,33 @@
       "coords": "50.89° N  4.34° E",
       "versions": [
         {
-          "label": "Driving",
+          "label": "Wide",
           "pair": [
             172,
             169
-          ]
+          ],
+          "photos": [],
+          "baseline": false
+        },
+        {
+          "label": "Original",
+          "pair": [
+            162,
+            161
+          ],
+          "photos": [],
+          "baseline": true
+        },
+        {
+          "label": "Portrait",
+          "pair": [
+            167,
+            166
+          ],
+          "photos": [
+            165
+          ],
+          "baseline": false
         }
       ]
     },
@@ -2081,7 +2140,12 @@
           "pair": [
             191,
             190
-          ]
+          ],
+          "photos": [
+            189,
+            188
+          ],
+          "baseline": false
         }
       ]
     }
