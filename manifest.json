@@ -2033,6 +2033,30 @@
       "place": "Cologne, Germany",
       "motion": "Pullback",
       "coords": "50.94° N  6.96° E",
+      "labels": {
+        "kind": "aerial",
+        "proxy_sha256": "4949d75d872bb1cbf7134ef9ad2dd02a942d37886123de4de268ede04a0360a3",
+        "limits": [
+          150,
+          920
+        ],
+        "classes": {
+          "Building": "e0614d",
+          "Road": "f6cc5f",
+          "Rail": "af80ed",
+          "Water": "3a8bdd",
+          "Vegetation": "51b369",
+          "Paved": "adadad",
+          "Terrain": "7e664d",
+          "Other": "ededed",
+          "Background": "000000"
+        },
+        "semantic": 35,
+        "depth": 31,
+        "mp4": "labels/cologne.mp4?v=fd1dcc4b8352",
+        "json": "labels/cologne.json?v=66e72a6a7cda",
+        "jpg": "labels/cologne.jpg?v=13186e00b1d3"
+      },
       "pair": {
         "proxy": 33,
         "without": 32,
@@ -2050,6 +2074,30 @@
       "place": "Paris, France",
       "motion": "Nadir pass",
       "coords": "48.87° N  2.30° E",
+      "labels": {
+        "kind": "aerial",
+        "proxy_sha256": "5db2154e582966d3be87a5b0d44ff5b9b8c90efeeb1071094a1d98c8a720e0f4",
+        "limits": [
+          345,
+          396
+        ],
+        "classes": {
+          "Building": "e0614d",
+          "Road": "f6cc5f",
+          "Rail": "af80ed",
+          "Water": "3a8bdd",
+          "Vegetation": "51b369",
+          "Paved": "adadad",
+          "Terrain": "7e664d",
+          "Other": "ededed",
+          "Background": "000000"
+        },
+        "semantic": 16,
+        "depth": 12,
+        "mp4": "labels/arc.mp4?v=b9b5d4fc32cc",
+        "json": "labels/arc.json?v=cff9ed73f001",
+        "jpg": "labels/arc.jpg?v=82cf1d2031d3"
+      },
       "pair": {
         "proxy": 14,
         "without": 13,
@@ -2067,6 +2115,30 @@
       "place": "Sydney, Australia",
       "motion": "Harbour traverse",
       "coords": "33.86° S  151.22° E",
+      "labels": {
+        "kind": "aerial",
+        "proxy_sha256": "5d77ec04c9fea8d12f345ea48f9f3602bf2f04479501e07f7c5d2b51e7c17a07",
+        "limits": [
+          198,
+          1022
+        ],
+        "classes": {
+          "Building": "e0614d",
+          "Road": "f6cc5f",
+          "Rail": "af80ed",
+          "Water": "3a8bdd",
+          "Vegetation": "51b369",
+          "Paved": "adadad",
+          "Terrain": "7e664d",
+          "Other": "ededed",
+          "Background": "000000"
+        },
+        "semantic": 65,
+        "depth": 63,
+        "mp4": "labels/sydney.mp4?v=62660f697839",
+        "json": "labels/sydney.json?v=f19adbfa7dd8",
+        "jpg": "labels/sydney.jpg?v=d041bf44d43b"
+      },
       "pair": {
         "proxy": 125,
         "without": 124,
@@ -2091,6 +2163,13 @@
       "place": "Liège, Belgium",
       "motion": "Cycling",
       "coords": "50.64° N  5.59° E",
+      "labels": {
+        "kind": "street",
+        "proxy_sha256": "caeb79a05598098f9da04e1b9c6f0f94eaf69bcec6850e5ddcf711b266295889",
+        "mp4": "labels/liege.mp4?v=4c8be3e973f0",
+        "json": "labels/liege.json?v=4c3f2a1c6fde",
+        "jpg": "labels/liege.jpg?v=c29e118e763b"
+      },
       "pair": {
         "proxy": 190,
         "without": 183,
@@ -2108,6 +2187,13 @@
       "place": "Brussels, Belgium",
       "motion": "Driving",
       "coords": "50.89° N  4.34° E",
+      "labels": {
+        "kind": "street",
+        "proxy_sha256": "ddd5905ba4ce4a2d15d39d6ab8bb60ac8a9d487d331c320a4cc2f007ef48670d",
+        "mp4": "labels/brussels.mp4?v=7b0d5579fa02",
+        "json": "labels/brussels.json?v=b64fead560e0",
+        "jpg": "labels/brussels.jpg?v=ba7517881298"
+      },
       "pair": {
         "proxy": 181,
         "without": 180,
