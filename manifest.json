@@ -692,8 +692,7 @@
       "sha256": "a3c1e7e5549bace934fea159c76504e510fae8b249ffe23c02fb371f7bdfe50f",
       "size": 5689173,
       "kind": "video",
-      "archived": false,
-      "poster": "media/a3c1e7e5549bace934fea159-60.jpg"
+      "archived": false
     },
     {
       "site": "sydney",
@@ -703,8 +702,7 @@
       "sha256": "dc1b859c3c1b024271b2b7340e5a02e7049b69342fef4f3bbc75b7df560346b5",
       "size": 559381,
       "kind": "video",
-      "archived": false,
-      "poster": "media/dc1b859c3c1b024271b2b734-60.jpg"
+      "archived": false
     },
     {
       "site": "sydney",
@@ -1094,8 +1092,7 @@
       "sha256": "b5c94480dda347ade1b2e4fc9495e002f551d67f924e81fb36dd65d9a16d78ff",
       "size": 4090183,
       "kind": "video",
-      "archived": false,
-      "poster": "media/b5c94480dda347ade1b2e4fc-60.jpg"
+      "archived": false
     },
     {
       "site": "arc",
@@ -1105,8 +1102,7 @@
       "sha256": "62a54ece1a1ec5b8df1e579f3404becfff222f78f7b7781fd40f2953a438c2c4",
       "size": 329857,
       "kind": "video",
-      "archived": false,
-      "poster": "media/62a54ece1a1ec5b8df1e579f-60.jpg"
+      "archived": false
     },
     {
       "site": "arc",
@@ -1196,8 +1192,7 @@
       "sha256": "f9709fac0af62dd60b07832affb4426d918cb85bbb14a50ab34b60d29a3791b1",
       "size": 5237332,
       "kind": "video",
-      "archived": false,
-      "poster": "media/f9709fac0af62dd60b07832a-60.jpg"
+      "archived": false
     },
     {
       "site": "eiffel",
@@ -1207,8 +1202,7 @@
       "sha256": "7c7d1284e70fd6eb08e6f185ad5f0f41cce619883e5301712714b9ec2b713529",
       "size": 4089330,
       "kind": "video",
-      "archived": false,
-      "poster": "media/7c7d1284e70fd6eb08e6f185-60.jpg"
+      "archived": false
     },
     {
       "site": "eiffel",
@@ -1554,8 +1548,7 @@
       "sha256": "d2a2f1b960991200d6938468c8dced58a3ec908ba094c64f0426015bfb8a5edd",
       "size": 11253393,
       "kind": "video",
-      "archived": false,
-      "poster": "media/d2a2f1b960991200d6938468-60.jpg"
+      "archived": false
     },
     {
       "site": "eiffel",
@@ -1625,8 +1618,7 @@
       "sha256": "ea1652b3863f6d432e6f61ae4a122a7e2f6a8990d0addaf8a353f03ca15eeb91",
       "size": 1069917,
       "kind": "video",
-      "archived": false,
-      "poster": "media/ea1652b3863f6d432e6f61ae-60.jpg"
+      "archived": false
     },
     {
       "site": "eiffel",
@@ -1686,8 +1678,7 @@
       "sha256": "6b6056d18d24028030a5c2bae59229202e143b3e769d2b038566c5ebefc92cae",
       "size": 6322278,
       "kind": "video",
-      "archived": false,
-      "poster": "media/6b6056d18d24028030a5c2ba-60.jpg"
+      "archived": false
     },
     {
       "site": "brussels",
@@ -1697,8 +1688,7 @@
       "sha256": "ddd5905ba4ce4a2d15d39d6ab8bb60ac8a9d487d331c320a4cc2f007ef48670d",
       "size": 494394,
       "kind": "video",
-      "archived": false,
-      "poster": "media/ddd5905ba4ce4a2d15d39d6a-60.jpg"
+      "archived": false
     },
     {
       "site": "brussels",
@@ -1738,8 +1728,7 @@
       "sha256": "60ffbc241bf4ffb7f089f8d9d90a8aab6c4ab0e8dd3b29e5e0f111e12a63fbae",
       "size": 5866134,
       "kind": "video",
-      "archived": false,
-      "poster": "media/60ffbc241bf4ffb7f089f8d9-60.jpg"
+      "archived": false
     },
     {
       "site": "brussels",
@@ -1749,8 +1738,7 @@
       "sha256": "ddd5905ba4ce4a2d15d39d6ab8bb60ac8a9d487d331c320a4cc2f007ef48670d",
       "size": 494394,
       "kind": "video",
-      "archived": false,
-      "poster": "media/ddd5905ba4ce4a2d15d39d6a-60.jpg"
+      "archived": false
     },
     {
       "site": "brussels",
@@ -1843,8 +1831,7 @@
       "sha256": "caeb79a05598098f9da04e1b9c6f0f94eaf69bcec6850e5ddcf711b266295889",
       "size": 193843,
       "kind": "video",
-      "archived": false,
-      "poster": "media/caeb79a05598098f9da04e1b-60.jpg"
+      "archived": false
     },
     {
       "site": "liege",
@@ -1986,8 +1973,7 @@
       "sha256": "f25a68f57ac91373adfab4eb949b0fbac91143b10f5637442133088b535b9c78",
       "size": 5183609,
       "kind": "video",
-      "archived": false,
-      "poster": "media/f25a68f57ac91373adfab4eb-60.jpg"
+      "archived": false
     },
     {
       "site": "luxembourg",
@@ -1997,8 +1983,7 @@
       "sha256": "b0df1b1027dda5362a68a4880aa6f5e72637230079a0eb97bfc3423d8c814d9d",
       "size": 445492,
       "kind": "video",
-      "archived": false,
-      "poster": "media/b0df1b1027dda5362a68a488-60.jpg"
+      "archived": false
     },
     {
       "site": "luxembourg",
@@ -2018,28 +2003,12 @@
       "place": "Cologne, Germany",
       "motion": "Pullback",
       "coords": "50.94° N  6.96° E",
-      "versions": [
-        {
-          "label": "Pullback",
-          "pair": [
-            33,
-            128
-          ],
-          "photos": [
-            132
-          ],
-          "baseline": false
-        },
-        {
-          "label": "Pullback",
-          "pair": [
-            33,
-            32
-          ],
-          "photos": [],
-          "baseline": true
-        }
-      ]
+      "pair": {
+        "proxy": 33,
+        "without": 32,
+        "with": 128,
+        "photo": 132
+      }
     },
     {
       "key": "arc",
@@ -2047,39 +2016,12 @@
       "place": "Paris, France",
       "motion": "Nadir pass",
       "coords": "48.87° N  2.30° E",
-      "versions": [
-        {
-          "label": "Run A",
-          "pair": [
-            14,
-            126
-          ],
-          "photos": [
-            106
-          ],
-          "baseline": false
-        },
-        {
-          "label": "Run A",
-          "pair": [
-            14,
-            13
-          ],
-          "photos": [],
-          "baseline": true
-        },
-        {
-          "label": "Run B",
-          "pair": [
-            109,
-            108
-          ],
-          "photos": [
-            106
-          ],
-          "baseline": false
-        }
-      ]
+      "pair": {
+        "proxy": 14,
+        "without": 13,
+        "with": 126,
+        "photo": 106
+      }
     },
     {
       "key": "sydney",
@@ -2087,66 +2029,19 @@
       "place": "Sydney, Australia",
       "motion": "Harbour traverse",
       "coords": "33.86° S  151.22° E",
-      "versions": [
-        {
-          "label": "Run B",
-          "pair": [
-            125,
-            129
-          ],
-          "photos": [
-            134
-          ],
-          "baseline": false
-        },
-        {
-          "label": "Run B",
-          "pair": [
-            125,
-            124
-          ],
-          "photos": [],
-          "baseline": true
-        },
-        {
-          "label": "Run A",
-          "pair": [
-            69,
-            68
-          ],
-          "photos": [],
-          "baseline": true
-        }
-      ]
+      "pair": {
+        "proxy": 125,
+        "without": 124,
+        "with": 129,
+        "photo": 134
+      }
     },
     {
       "key": "eiffel",
       "label": "Eiffel Tower",
       "place": "Paris, France",
       "motion": "Orbit",
-      "coords": "48.86° N  2.29° E",
-      "versions": [
-        {
-          "label": "Run A",
-          "pair": [
-            160,
-            153
-          ],
-          "photos": [],
-          "baseline": true
-        },
-        {
-          "label": "Run B",
-          "pair": [
-            119,
-            118
-          ],
-          "photos": [
-            121
-          ],
-          "baseline": false
-        }
-      ]
+      "coords": "48.86° N  2.29° E"
     },
     {
       "key": "liege",
@@ -2154,28 +2049,12 @@
       "place": "Liège, Belgium",
       "motion": "Cycling",
       "coords": "50.64° N  5.59° E",
-      "versions": [
-        {
-          "label": "Cycling",
-          "pair": [
-            187,
-            186
-          ],
-          "photos": [
-            185
-          ],
-          "baseline": false
-        },
-        {
-          "label": "Original",
-          "pair": [
-            181,
-            180
-          ],
-          "photos": [],
-          "baseline": true
-        }
-      ]
+      "pair": {
+        "proxy": 187,
+        "without": 180,
+        "with": 186,
+        "photo": 185
+      }
     },
     {
       "key": "brussels",
@@ -2183,69 +2062,19 @@
       "place": "Brussels, Belgium",
       "motion": "Driving",
       "coords": "50.89° N  4.34° E",
-      "versions": [
-        {
-          "label": "Wide",
-          "pair": [
-            177,
-            127
-          ],
-          "photos": [
-            170
-          ],
-          "baseline": false
-        },
-        {
-          "label": "Wide",
-          "pair": [
-            177,
-            174
-          ],
-          "photos": [],
-          "baseline": true
-        },
-        {
-          "label": "Original",
-          "pair": [
-            167,
-            166
-          ],
-          "photos": [],
-          "baseline": true
-        },
-        {
-          "label": "Portrait",
-          "pair": [
-            172,
-            171
-          ],
-          "photos": [
-            170
-          ],
-          "baseline": false
-        }
-      ]
+      "pair": {
+        "proxy": 177,
+        "without": 174,
+        "with": 127,
+        "photo": 170
+      }
     },
     {
       "key": "luxembourg",
       "label": "Gare Centrale",
       "place": "Luxembourg City",
       "motion": "Platform walk",
-      "coords": "49.60° N  6.13° E",
-      "versions": [
-        {
-          "label": "Walking",
-          "pair": [
-            196,
-            195
-          ],
-          "photos": [
-            194,
-            193
-          ],
-          "baseline": false
-        }
-      ]
+      "coords": "49.60° N  6.13° E"
     }
   ],
   "stills": [
