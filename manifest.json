@@ -1274,6 +1274,39 @@
     },
     {
       "site": "arc",
+      "path": "regional-landmarks/photo-pairs/arc/realistic.mp4",
+      "name": "realistic.mp4",
+      "url": "media/93b18d0a9dba474cb9d26005.mp4",
+      "sha256": "93b18d0a9dba474cb9d260059638c1715530968ad45c40e27c14c18ad982e720",
+      "size": 8481329,
+      "kind": "video",
+      "archived": false,
+      "poster": "media/93b18d0a9dba474cb9d26005-60.jpg"
+    },
+    {
+      "site": "brussels",
+      "path": "regional-landmarks/photo-pairs/brussels/realistic.mp4",
+      "name": "realistic.mp4",
+      "url": "media/ac198145bf701ded91f944ee.mp4",
+      "sha256": "ac198145bf701ded91f944ee4063d8132f48b3d144e9bef41251a932ae65cc94",
+      "size": 5871899,
+      "kind": "video",
+      "archived": false,
+      "poster": "media/ac198145bf701ded91f944ee-60.jpg"
+    },
+    {
+      "site": "sydney",
+      "path": "regional-landmarks/photo-pairs/sydney-b/realistic.mp4",
+      "name": "realistic.mp4",
+      "url": "media/10ebc960b5baf3c6e0ec6b7a.mp4",
+      "sha256": "10ebc960b5baf3c6e0ec6b7a01a28bfe01649d07f0f8f085eb5b476df2c13369",
+      "size": 5647982,
+      "kind": "video",
+      "archived": false,
+      "poster": "media/10ebc960b5baf3c6e0ec6b7a-60.jpg"
+    },
+    {
+      "site": "arc",
       "path": "regional-landmarks/reference-skill-validation/arc-ign.jpg",
       "name": "arc-ign.jpg",
       "url": "media/192abfbacb80bd842e2ef42d.jpg",
@@ -1289,6 +1322,16 @@
       "url": "media/12fa0c0d50c6f0480faba9ea.png",
       "sha256": "12fa0c0d50c6f0480faba9ea71cc1ebf8426257380ed2df16977d9142e725bb2",
       "size": 372476,
+      "kind": "image",
+      "archived": false
+    },
+    {
+      "site": "cologne",
+      "path": "regional-landmarks/reference-skill-validation/cologne-dom.jpg",
+      "name": "cologne-dom.jpg",
+      "url": "media/cccdfc92aa5ad531fe3bd4f0.jpg",
+      "sha256": "cccdfc92aa5ad531fe3bd4f0eb55916785326e3aec0361280dfa44bea44ca6a0",
+      "size": 334223,
       "kind": "image",
       "archived": false
     },
@@ -1972,7 +2015,7 @@
             32
           ],
           "photos": [],
-          "baseline": false
+          "baseline": true
         }
       ]
     },
@@ -1983,6 +2026,17 @@
       "motion": "Nadir pass",
       "coords": "48.87° N  2.30° E",
       "versions": [
+        {
+          "label": "Run A",
+          "pair": [
+            14,
+            126
+          ],
+          "photos": [
+            106
+          ],
+          "baseline": false
+        },
         {
           "label": "Run A",
           "pair": [
@@ -2016,10 +2070,21 @@
           "label": "Run B",
           "pair": [
             125,
+            128
+          ],
+          "photos": [
+            133
+          ],
+          "baseline": false
+        },
+        {
+          "label": "Run B",
+          "pair": [
+            125,
             124
           ],
           "photos": [],
-          "baseline": false
+          "baseline": true
         },
         {
           "label": "Run A",
@@ -2028,7 +2093,7 @@
             68
           ],
           "photos": [],
-          "baseline": false
+          "baseline": true
         }
       ]
     },
@@ -2042,8 +2107,8 @@
         {
           "label": "Run A",
           "pair": [
-            155,
-            148
+            159,
+            152
           ],
           "photos": [],
           "baseline": true
@@ -2071,19 +2136,19 @@
         {
           "label": "Cycling",
           "pair": [
-            182,
-            181
+            186,
+            185
           ],
           "photos": [
-            180
+            184
           ],
           "baseline": false
         },
         {
           "label": "Original",
           "pair": [
-            176,
-            175
+            180,
+            179
           ],
           "photos": [],
           "baseline": true
@@ -2100,17 +2165,28 @@
         {
           "label": "Wide",
           "pair": [
-            172,
+            176,
+            127
+          ],
+          "photos": [
             169
           ],
-          "photos": [],
           "baseline": false
+        },
+        {
+          "label": "Wide",
+          "pair": [
+            176,
+            173
+          ],
+          "photos": [],
+          "baseline": true
         },
         {
           "label": "Original",
           "pair": [
-            162,
-            161
+            166,
+            165
           ],
           "photos": [],
           "baseline": true
@@ -2118,11 +2194,11 @@
         {
           "label": "Portrait",
           "pair": [
-            167,
-            166
+            171,
+            170
           ],
           "photos": [
-            165
+            169
           ],
           "baseline": false
         }
@@ -2138,12 +2214,12 @@
         {
           "label": "Walking",
           "pair": [
-            191,
-            190
+            195,
+            194
           ],
           "photos": [
-            189,
-            188
+            193,
+            192
           ],
           "baseline": false
         }
@@ -2155,16 +2231,16 @@
       "key": "eiffel",
       "model": "Gemini",
       "pair": [
-        147,
-        150
+        151,
+        154
       ]
     },
     {
       "key": "eiffel",
       "model": "GPT",
       "pair": [
-        147,
-        151
+        151,
+        155
       ]
     },
     {
@@ -2179,8 +2255,8 @@
       "key": "sydney",
       "model": "Gemini",
       "pair": [
-        134,
-        136
+        138,
+        140
       ]
     }
   ]
