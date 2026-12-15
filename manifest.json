@@ -1295,6 +1295,17 @@
       "poster": "media/ac198145bf701ded91f944ee-60.jpg"
     },
     {
+      "site": "cologne",
+      "path": "regional-landmarks/photo-pairs/cologne/realistic.mp4",
+      "name": "realistic.mp4",
+      "url": "media/1f4081d3e7a99db86bb17d78.mp4",
+      "sha256": "1f4081d3e7a99db86bb17d78cbca8ccbe80a89411160be102ba649294945212b",
+      "size": 4172522,
+      "kind": "video",
+      "archived": false,
+      "poster": "media/1f4081d3e7a99db86bb17d78-60.jpg"
+    },
+    {
       "site": "sydney",
       "path": "regional-landmarks/photo-pairs/sydney-b/realistic.mp4",
       "name": "realistic.mp4",
@@ -2012,6 +2023,17 @@
           "label": "Pullback",
           "pair": [
             33,
+            128
+          ],
+          "photos": [
+            132
+          ],
+          "baseline": false
+        },
+        {
+          "label": "Pullback",
+          "pair": [
+            33,
             32
           ],
           "photos": [],
@@ -2070,10 +2092,10 @@
           "label": "Run B",
           "pair": [
             125,
-            128
+            129
           ],
           "photos": [
-            133
+            134
           ],
           "baseline": false
         },
@@ -2107,8 +2129,8 @@
         {
           "label": "Run A",
           "pair": [
-            159,
-            152
+            160,
+            153
           ],
           "photos": [],
           "baseline": true
@@ -2136,19 +2158,19 @@
         {
           "label": "Cycling",
           "pair": [
-            186,
-            185
+            187,
+            186
           ],
           "photos": [
-            184
+            185
           ],
           "baseline": false
         },
         {
           "label": "Original",
           "pair": [
-            180,
-            179
+            181,
+            180
           ],
           "photos": [],
           "baseline": true
@@ -2165,19 +2187,19 @@
         {
           "label": "Wide",
           "pair": [
-            176,
+            177,
             127
           ],
           "photos": [
-            169
+            170
           ],
           "baseline": false
         },
         {
           "label": "Wide",
           "pair": [
-            176,
-            173
+            177,
+            174
           ],
           "photos": [],
           "baseline": true
@@ -2185,8 +2207,8 @@
         {
           "label": "Original",
           "pair": [
-            166,
-            165
+            167,
+            166
           ],
           "photos": [],
           "baseline": true
@@ -2194,11 +2216,11 @@
         {
           "label": "Portrait",
           "pair": [
-            171,
-            170
+            172,
+            171
           ],
           "photos": [
-            169
+            170
           ],
           "baseline": false
         }
@@ -2214,12 +2236,12 @@
         {
           "label": "Walking",
           "pair": [
-            195,
-            194
+            196,
+            195
           ],
           "photos": [
-            193,
-            192
+            194,
+            193
           ],
           "baseline": false
         }
@@ -2231,16 +2253,16 @@
       "key": "eiffel",
       "model": "Gemini",
       "pair": [
-        151,
-        154
+        152,
+        155
       ]
     },
     {
       "key": "eiffel",
       "model": "GPT",
       "pair": [
-        151,
-        155
+        152,
+        156
       ]
     },
     {
@@ -2255,8 +2277,8 @@
       "key": "sydney",
       "model": "Gemini",
       "pair": [
-        138,
-        140
+        139,
+        141
       ]
     }
   ]
