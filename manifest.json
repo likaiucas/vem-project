@@ -1758,8 +1758,7 @@
       "sha256": "a5df8422f0f312037bb5551121723828f3edec09c4684a5fb4e7632428b68791",
       "size": 6154221,
       "kind": "video",
-      "archived": false,
-      "poster": "media/a5df8422f0f312037bb55511-60.jpg"
+      "archived": false
     },
     {
       "site": "brussels",
@@ -1789,8 +1788,7 @@
       "sha256": "c00f23a62f98c6b6c5d9fb5ac8a6136edb81bd5e85d722beebe682b743791afe",
       "size": 191679,
       "kind": "video",
-      "archived": false,
-      "poster": "media/c00f23a62f98c6b6c5d9fb5a-60.jpg"
+      "archived": false
     },
     {
       "site": "brussels",
@@ -1801,6 +1799,38 @@
       "size": 494394,
       "kind": "video",
       "archived": false
+    },
+    {
+      "site": "brussels",
+      "path": "street-tours/brussels-atomium/proxy-only-20261216/reference.mp4",
+      "name": "reference.mp4",
+      "url": "media/ddd5905ba4ce4a2d15d39d6a.mp4",
+      "sha256": "ddd5905ba4ce4a2d15d39d6ab8bb60ac8a9d487d331c320a4cc2f007ef48670d",
+      "size": 494394,
+      "kind": "video",
+      "archived": false
+    },
+    {
+      "site": "brussels",
+      "path": "street-tours/brussels-atomium/proxy-only-20261216-retry/realistic.mp4",
+      "name": "realistic.mp4",
+      "url": "media/47ea0d1d26fb780e724acaf0.mp4",
+      "sha256": "47ea0d1d26fb780e724acaf0360596b8fd9ebde20f424aab8a8feb101ae1674e",
+      "size": 6803864,
+      "kind": "video",
+      "archived": false,
+      "poster": "media/47ea0d1d26fb780e724acaf0-60.jpg"
+    },
+    {
+      "site": "brussels",
+      "path": "street-tours/brussels-atomium/proxy-only-20261216-retry/reference.mp4",
+      "name": "reference.mp4",
+      "url": "media/ddd5905ba4ce4a2d15d39d6a.mp4",
+      "sha256": "ddd5905ba4ce4a2d15d39d6ab8bb60ac8a9d487d331c320a4cc2f007ef48670d",
+      "size": 494394,
+      "kind": "video",
+      "archived": false,
+      "poster": "media/ddd5905ba4ce4a2d15d39d6a-60.jpg"
     },
     {
       "site": "brussels",
@@ -2008,6 +2038,10 @@
         "without": 32,
         "with": 128,
         "photo": 132
+      },
+      "scores": {
+        "without": 18.77,
+        "with": 22.86
       }
     },
     {
@@ -2021,6 +2055,10 @@
         "without": 13,
         "with": 126,
         "photo": 106
+      },
+      "scores": {
+        "without": 13.88,
+        "with": 20.13
       }
     },
     {
@@ -2034,6 +2072,10 @@
         "without": 124,
         "with": 129,
         "photo": 134
+      },
+      "scores": {
+        "without": 14.96,
+        "with": 10.16
       }
     },
     {
@@ -2050,10 +2092,14 @@
       "motion": "Cycling",
       "coords": "50.64° N  5.59° E",
       "pair": {
-        "proxy": 187,
-        "without": 180,
-        "with": 186,
-        "photo": 185
+        "proxy": 190,
+        "without": 183,
+        "with": 189,
+        "photo": 188
+      },
+      "scores": {
+        "without": 40.88,
+        "with": 37.29
       }
     },
     {
@@ -2063,10 +2109,15 @@
       "motion": "Driving",
       "coords": "50.89° N  4.34° E",
       "pair": {
-        "proxy": 177,
-        "without": 174,
+        "proxy": 181,
+        "without": 180,
         "with": 127,
-        "photo": 170
+        "photo": 170,
+        "proxy_with": 177
+      },
+      "scores": {
+        "without": 40.11,
+        "with": 35.7
       }
     },
     {

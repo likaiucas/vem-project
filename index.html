@@ -5,33 +5,35 @@
 <title>Vision Earth Model · Project gallery</title>
 <meta name="description" content="Explore map-based aerial and street observations alongside generated video and stills from five matched video comparisons and the original media archive.">
 <link rel="stylesheet" href="style.css?v=0517dcb2a08e">
-<script defer src="gallery.js?v=a5a246265c51"></script><script defer src="app.js?v=fbba02fd0700"></script>
+<script defer src="gallery.js?v=3745b44d29f2"></script><script defer src="app.js?v=255364426aa8"></script>
 </head>
 <body>
 <header><div class="wrap bar">
 <a href="#top" class="logo" aria-label="VEM home"><svg width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><g transform="rotate(-28 16 16)"><circle cx="16" cy="16" r="14"/><ellipse cx="16" cy="16" rx="6" ry="14"/><path d="M2 16h28M5 8q11 5 22 0M5 24q11-5 22 0"/></g></svg> VEM</a>
-<nav><a href="#references">Video pairs</a><a href="#images">Images</a><a href="#archive">Archive</a><a class="paper" href="main.pdf?v=8bfe09d69030">Paper ↗</a></nav>
+<nav><a href="#references">Video pairs</a><a href="#images">Images</a><a href="#archive">Archive</a><a class="paper" href="main.pdf?v=e1173625b781">Paper ↗</a></nav>
 </div></header>
 <main id="top" class="wrap">
 <div class="intro"><div><div class="tag">Geospatial simulation &nbsp; / &nbsp; Research gallery</div>
 <h1>Vision Earth Model</h1>
 <p class="subtitle">A Code-Driven World Model Grounded in an Earth Proxy</p>
 <a href="https://github.com/likaiucas/Vision-Earth-Model">Source code ↗</a></div>
-<a class="atlas" href="atlas-screen.pdf?v=a9d9b21f2a70">Visual atlas &nbsp; ↗</a></div>
+<a class="atlas" href="atlas-screen.pdf?v=ac9196603b8c">Visual atlas &nbsp; ↗</a></div>
 <section id="references">
 <div id="places" class="places" aria-label="Choose a location"></div>
-<div class="line"><div><h2 id="title"></h2><p id="details"></p></div><span class="tag">Same proxy · MiniMax H3</span></div>
+<div class="line"><div><h2 id="title"></h2><p id="details"></p></div><span class="tag">Same camera path · MiniMax H3</span></div>
 <div class="pair">
-<figure><video muted playsinline preload="metadata" id="without" aria-label="H3 without photo"></video><figcaption>Without photo</figcaption><a id="save-without" download>Original ↓</a></figure>
-<figure><video muted playsinline preload="metadata" id="with" aria-label="H3 with photo"></video><figcaption>With photo</figcaption><a id="save-with" download>Original ↓</a></figure>
+<figure><video muted playsinline preload="metadata" id="without" aria-label="H3 without photo"></video><figcaption>Without photo <span id="score-without"></span></figcaption><a id="save-without" download>Original ↓</a></figure>
+<figure><video muted playsinline preload="metadata" id="with" aria-label="H3 with photo"></video><figcaption>With photo <span id="score-with"></span></figcaption><a id="save-with" download>Original ↓</a></figure>
 </div>
 <div class="controller"><button id="play">▶ Play</button><input id="seek" type="range" min="0" max="119" step="1" value="60" aria-label="Seek all videos"><output id="time">2.50 / 5 s</output><button id="loop" aria-pressed="true">Loop</button></div>
 <div class="pair inputs">
-<figure><video muted playsinline preload="metadata" id="proxy" aria-label="Proxy used in both runs"></video><figcaption>Earth Proxy <span>Both runs</span></figcaption><a id="save-proxy" download>Original ↓</a></figure>
+<figure><video muted playsinline preload="metadata" id="proxy" aria-label="Earth Proxy input"></video><figcaption>Earth Proxy <span id="proxy-label"></span></figcaption><a id="save-proxy" download>Original ↓</a></figure>
 <a id="photo" target="_blank" rel="noopener"><figure><img id="photo-img" alt=""><figcaption>Photo input ↗ <span>Right run only</span></figcaption></figure></a>
 </div>
 <p id="note"></p>
-<p>Both outputs use the same proxy file. The photo guides appearance and may show a different angle. Prompts and sampling can vary. Playback covers the first five seconds.</p>
+<p id="scores"></p>
+<p id="encodings" hidden>The two inputs encode the same 120 frames differently. The player shows the video-only input. <a id="proxy_with" download>Download the photo run’s proxy ↓</a></p>
+<p>The photo guides appearance and may show a different angle. Prompts and sampling can vary. Playback covers the first five seconds.</p>
 </section>
 <section id="images"><div class="tag">02 &nbsp; / &nbsp; Single images</div><h2>From map to still</h2>
 <p>Open either image to inspect its original resolution. These early tests are separate from the video evaluation.</p>
