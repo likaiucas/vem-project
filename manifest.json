@@ -636,6 +636,46 @@
     },
     {
       "site": "sydney",
+      "path": "regional-landmarks/aerial-regression/verified/sydney-harbour-podium-v4/depth.mkv",
+      "name": "depth.mkv",
+      "url": "media/8c9bab7d32fa7544052629cd.mkv",
+      "sha256": "8c9bab7d32fa7544052629cd696fc3e8b7483f1a32b28ad6395e2e8d1ce25671",
+      "size": 1743182,
+      "kind": "data",
+      "archived": false
+    },
+    {
+      "site": "sydney",
+      "path": "regional-landmarks/aerial-regression/verified/sydney-harbour-podium-v4/reference.mp4",
+      "name": "reference.mp4",
+      "url": "media/d6a3101929133e2133fec9c3.mp4",
+      "sha256": "d6a3101929133e2133fec9c38ae54e3bb4f2fd215ae64253ef012d8070b9e987",
+      "size": 571715,
+      "kind": "video",
+      "archived": false
+    },
+    {
+      "site": "sydney",
+      "path": "regional-landmarks/aerial-regression/verified/sydney-harbour-podium-v4/semantics.mkv",
+      "name": "semantics.mkv",
+      "url": "media/f1db8878b29e7e7d2cb2009a.mkv",
+      "sha256": "f1db8878b29e7e7d2cb2009abf7c68eb80b59f9cfa0f6f8235dc20a34fd64af0",
+      "size": 2877700,
+      "kind": "data",
+      "archived": false
+    },
+    {
+      "site": "sydney",
+      "path": "regional-landmarks/aerial-regression/verified/sydney-harbour-podium-v4/semantics.mp4",
+      "name": "semantics.mp4",
+      "url": "media/4153dfd16cf998b90c0be791.mp4",
+      "sha256": "4153dfd16cf998b90c0be79148f8a46028bc3b0bf8bff1cb51b15835e3bc0ac2",
+      "size": 692321,
+      "kind": "video",
+      "archived": false
+    },
+    {
+      "site": "sydney",
       "path": "regional-landmarks/aerial-regression/verified/sydney-harbour-preserved-coverage/depth.mkv",
       "name": "depth.mkv",
       "url": "media/8a6b7480532bc9de2afd183c.mkv",
@@ -1192,7 +1232,8 @@
       "sha256": "f9709fac0af62dd60b07832affb4426d918cb85bbb14a50ab34b60d29a3791b1",
       "size": 5237332,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/f9709fac0af62dd60b07832a-60.jpg"
     },
     {
       "site": "eiffel",
@@ -1202,7 +1243,8 @@
       "sha256": "7c7d1284e70fd6eb08e6f185ad5f0f41cce619883e5301712714b9ec2b713529",
       "size": 4089330,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/7c7d1284e70fd6eb08e6f185-60.jpg"
     },
     {
       "site": "eiffel",
@@ -1548,7 +1590,8 @@
       "sha256": "d2a2f1b960991200d6938468c8dced58a3ec908ba094c64f0426015bfb8a5edd",
       "size": 11253393,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/d2a2f1b960991200d6938468-60.jpg"
     },
     {
       "site": "eiffel",
@@ -1618,7 +1661,8 @@
       "sha256": "ea1652b3863f6d432e6f61ae4a122a7e2f6a8990d0addaf8a353f03ca15eeb91",
       "size": 1069917,
       "kind": "video",
-      "archived": false
+      "archived": false,
+      "poster": "media/ea1652b3863f6d432e6f61ae-60.jpg"
     },
     {
       "site": "eiffel",
@@ -2035,7 +2079,7 @@
       "coords": "50.94° N  6.96° E",
       "labels": {
         "kind": "aerial",
-        "proxy_sha256": "4949d75d872bb1cbf7134ef9ad2dd02a942d37886123de4de268ede04a0360a3",
+        "rgb": 34,
         "limits": [
           150,
           920
@@ -2053,15 +2097,16 @@
         },
         "semantic": 35,
         "depth": 31,
-        "mp4": "labels/cologne.mp4?v=fd1dcc4b8352",
-        "json": "labels/cologne.json?v=66e72a6a7cda",
-        "jpg": "labels/cologne.jpg?v=13186e00b1d3"
+        "proxy_sha256": "ea2a4e2d3c14ee82f09ebaa709fdbbdfc397078424d811a243d4e23d6b59d6c9",
+        "mp4": "labels/cologne.mp4?v=b224231de20d",
+        "json": "labels/cologne.json?v=1a7d0a8a754d",
+        "jpg": "labels/cologne.jpg?v=272aba41649f"
       },
       "pair": {
         "proxy": 33,
         "without": 32,
-        "with": 128,
-        "photo": 132
+        "with": 132,
+        "photo": 136
       },
       "scores": {
         "without": 18.77,
@@ -2076,7 +2121,7 @@
       "coords": "48.87° N  2.30° E",
       "labels": {
         "kind": "aerial",
-        "proxy_sha256": "5db2154e582966d3be87a5b0d44ff5b9b8c90efeeb1071094a1d98c8a720e0f4",
+        "rgb": 15,
         "limits": [
           345,
           396
@@ -2094,15 +2139,16 @@
         },
         "semantic": 16,
         "depth": 12,
-        "mp4": "labels/arc.mp4?v=b9b5d4fc32cc",
-        "json": "labels/arc.json?v=cff9ed73f001",
-        "jpg": "labels/arc.jpg?v=82cf1d2031d3"
+        "proxy_sha256": "c5e34c0f141c1a69ff41f4713cebda1a79771fedfbc2bd58ff66b655b3dba165",
+        "mp4": "labels/arc.mp4?v=6f430c76645b",
+        "json": "labels/arc.json?v=e3d968cc2d45",
+        "jpg": "labels/arc.jpg?v=530947fe0eb4"
       },
       "pair": {
         "proxy": 14,
         "without": 13,
-        "with": 126,
-        "photo": 106
+        "with": 130,
+        "photo": 110
       },
       "scores": {
         "without": 13.88,
@@ -2117,9 +2163,9 @@
       "coords": "33.86° S  151.22° E",
       "labels": {
         "kind": "aerial",
-        "proxy_sha256": "5d77ec04c9fea8d12f345ea48f9f3602bf2f04479501e07f7c5d2b51e7c17a07",
+        "rgb": 64,
         "limits": [
-          198,
+          195,
           1022
         ],
         "classes": {
@@ -2135,15 +2181,16 @@
         },
         "semantic": 65,
         "depth": 63,
-        "mp4": "labels/sydney.mp4?v=62660f697839",
-        "json": "labels/sydney.json?v=f19adbfa7dd8",
-        "jpg": "labels/sydney.jpg?v=d041bf44d43b"
+        "proxy_sha256": "d6a3101929133e2133fec9c38ae54e3bb4f2fd215ae64253ef012d8070b9e987",
+        "mp4": "labels/sydney.mp4?v=47bbc8522648",
+        "json": "labels/sydney.json?v=d85ce8a1dd86",
+        "jpg": "labels/sydney.jpg?v=c6d276d2ea58"
       },
       "pair": {
-        "proxy": 125,
-        "without": 124,
-        "with": 129,
-        "photo": 134
+        "proxy": 129,
+        "without": 128,
+        "with": 133,
+        "photo": 138
       },
       "scores": {
         "without": 14.96,
@@ -2155,7 +2202,39 @@
       "label": "Eiffel Tower",
       "place": "Paris, France",
       "motion": "Orbit",
-      "coords": "48.86° N  2.29° E"
+      "coords": "48.86° N  2.29° E",
+      "orbit": {
+        "proxy": 164,
+        "without": 157,
+        "proxy_with": 123,
+        "photo": 125,
+        "with": 122
+      },
+      "labels": {
+        "kind": "aerial",
+        "rgb": 40,
+        "limits": [
+          422,
+          1072
+        ],
+        "classes": {
+          "Building": "e0614d",
+          "Road": "f6cc5f",
+          "Rail": "af80ed",
+          "Water": "3a8bdd",
+          "Vegetation": "51b369",
+          "Paved": "adadad",
+          "Terrain": "7e664d",
+          "Other": "ededed",
+          "Background": "000000"
+        },
+        "semantic": 41,
+        "depth": 39,
+        "proxy_sha256": "2de13f19be99f9283d0ba9bc408435341c6d3f1ca06ef929d7e888468c316f41",
+        "mp4": "labels/eiffel.mp4?v=3c9207a02110",
+        "json": "labels/eiffel.json?v=9d88d8b7cf17",
+        "jpg": "labels/eiffel.jpg?v=64bbca9cd0cd"
+      }
     },
     {
       "key": "liege",
@@ -2171,10 +2250,10 @@
         "jpg": "labels/liege.jpg?v=c29e118e763b"
       },
       "pair": {
-        "proxy": 190,
-        "without": 183,
-        "with": 189,
-        "photo": 188
+        "proxy": 194,
+        "without": 187,
+        "with": 193,
+        "photo": 192
       },
       "scores": {
         "without": 40.88,
@@ -2195,11 +2274,11 @@
         "jpg": "labels/brussels.jpg?v=ba7517881298"
       },
       "pair": {
-        "proxy": 181,
-        "without": 180,
-        "with": 127,
-        "photo": 170,
-        "proxy_with": 177
+        "proxy": 185,
+        "without": 184,
+        "with": 131,
+        "photo": 174,
+        "proxy_with": 181
       },
       "scores": {
         "without": 40.11,
@@ -2219,32 +2298,32 @@
       "key": "eiffel",
       "model": "Gemini",
       "pair": [
-        152,
-        155
+        156,
+        159
       ]
     },
     {
       "key": "eiffel",
       "model": "GPT",
       "pair": [
-        152,
-        156
+        156,
+        160
       ]
     },
     {
       "key": "arc",
       "model": "Gemini",
       "pair": [
-        77,
-        80
+        81,
+        84
       ]
     },
     {
       "key": "sydney",
       "model": "Gemini",
       "pair": [
-        139,
-        141
+        143,
+        145
       ]
     }
   ]
