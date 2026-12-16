@@ -795,6 +795,56 @@
       "archived": false
     },
     {
+      "site": "sydney",
+      "path": "regional-landmarks/aerial-regression/verified/sydney-still-surface-v4/sydney-gemini.jpg",
+      "name": "sydney-gemini.jpg",
+      "url": "media/5f74d23f582892931c4e2b21.jpg",
+      "sha256": "5f74d23f582892931c4e2b21fc0bbdb97f83d5275463cabfc716b82a093bb3ca",
+      "size": 329100,
+      "kind": "image",
+      "archived": false
+    },
+    {
+      "site": "sydney",
+      "path": "regional-landmarks/aerial-regression/verified/sydney-still-surface-v4/sydney-surface-01.png",
+      "name": "sydney-surface-01.png",
+      "url": "media/97548d8291c911d0c1c4b23a.png",
+      "sha256": "97548d8291c911d0c1c4b23aee1a19b72909fa68ebfbeb7f5786c2eb1076843f",
+      "size": 39668,
+      "kind": "image",
+      "archived": false
+    },
+    {
+      "site": "sydney",
+      "path": "regional-landmarks/aerial-regression/verified/sydney-still-surface-v4/sydney-surface-02-labels.png",
+      "name": "sydney-surface-02-labels.png",
+      "url": "media/87658bf8e7774d1c0e19424f.png",
+      "sha256": "87658bf8e7774d1c0e19424f91f0200fd6f071170b2e0e0fbe1eca5ced2c2f64",
+      "size": 16601,
+      "kind": "image",
+      "archived": false
+    },
+    {
+      "site": "sydney",
+      "path": "regional-landmarks/aerial-regression/verified/sydney-still-surface-v4/sydney-surface-02.png",
+      "name": "sydney-surface-02.png",
+      "url": "media/888f633ba2dadff2325bb6f4.png",
+      "sha256": "888f633ba2dadff2325bb6f4a3cf5481545a7497d0998832fac07b805adc643b",
+      "size": 43457,
+      "kind": "image",
+      "archived": false
+    },
+    {
+      "site": "sydney",
+      "path": "regional-landmarks/aerial-regression/verified/sydney-still-surface-v4/sydney-surface-03.png",
+      "name": "sydney-surface-03.png",
+      "url": "media/ecae4b4273aa54d4d590c115.png",
+      "sha256": "ecae4b4273aa54d4d590c1154a8a7bfe74124d265759ca0a8d60efa2fda0e244",
+      "size": 40222,
+      "kind": "image",
+      "archived": false
+    },
+    {
       "site": "arc",
       "path": "regional-landmarks/arc-de-triomphe-flight-realistic.mp4",
       "name": "arc-de-triomphe-flight-realistic.mp4",
@@ -1420,7 +1470,7 @@
       "sha256": "eaff264c33e88a83986622224313f167ceef0d137f536637c7e3701130421a92",
       "size": 4696495,
       "kind": "video",
-      "archived": false
+      "archived": true
     },
     {
       "site": "sydney",
@@ -1430,7 +1480,7 @@
       "sha256": "e3a43ab6e9905f368fb9d586ed02427e42a217fe7509dce080449b77c6e6b876",
       "size": 406364,
       "kind": "video",
-      "archived": false
+      "archived": true
     },
     {
       "site": "sydney",
@@ -1440,7 +1490,7 @@
       "sha256": "8ff97c6391c199a43e212d7a3da92559d097f02aaaf075700ad7f39b991ef8eb",
       "size": 35665,
       "kind": "image",
-      "archived": false
+      "archived": true
     },
     {
       "site": "sydney",
@@ -1450,7 +1500,7 @@
       "sha256": "eeb1fb2f700c476a75ce0238f3139bd7606a6e1d4f630cdd2666e2cd5e3f3931",
       "size": 40599,
       "kind": "image",
-      "archived": false
+      "archived": true
     },
     {
       "site": "sydney",
@@ -1460,7 +1510,7 @@
       "sha256": "4fc3cd53ab3c42dd9a8296b593472443f05ba6eb2a4610441e040be0679e6f31",
       "size": 38977,
       "kind": "image",
-      "archived": false
+      "archived": true
     },
     {
       "site": "sydney",
@@ -1470,7 +1520,7 @@
       "sha256": "cf2e7da20a01fb98f825c416e9912e8419db0888a126f93ecabc47d3839298ba",
       "size": 2186894,
       "kind": "image",
-      "archived": false
+      "archived": true
     },
     {
       "site": "sydney",
@@ -1692,7 +1742,7 @@
       "sha256": "16ff311565288ddbc500e1bde255de8d29c6431a45603119f2ccdb037de216cf",
       "size": 1814903,
       "kind": "image",
-      "archived": false
+      "archived": true
     },
     {
       "site": "sydney",
@@ -1702,7 +1752,7 @@
       "sha256": "c8aef672de3305c38be0242bc8625dcf042c2c242885bbe8ea410d0e861c118b",
       "size": 15907,
       "kind": "image",
-      "archived": false
+      "archived": true
     },
     {
       "site": "brussels",
@@ -2105,8 +2155,8 @@
       "pair": {
         "proxy": 33,
         "without": 32,
-        "with": 132,
-        "photo": 136
+        "with": 137,
+        "photo": 141
       },
       "scores": {
         "without": 18.77,
@@ -2147,8 +2197,8 @@
       "pair": {
         "proxy": 14,
         "without": 13,
-        "with": 130,
-        "photo": 110
+        "with": 135,
+        "photo": 115
       },
       "scores": {
         "without": 13.88,
@@ -2187,10 +2237,10 @@
         "jpg": "labels/sydney.jpg?v=c6d276d2ea58"
       },
       "pair": {
-        "proxy": 129,
-        "without": 128,
-        "with": 133,
-        "photo": 138
+        "proxy": 134,
+        "without": 133,
+        "with": 138,
+        "photo": 143
       },
       "scores": {
         "without": 14.96,
@@ -2204,11 +2254,11 @@
       "motion": "Orbit",
       "coords": "48.86° N  2.29° E",
       "orbit": {
-        "proxy": 164,
-        "without": 157,
-        "proxy_with": 123,
-        "photo": 125,
-        "with": 122
+        "proxy": 169,
+        "without": 162,
+        "proxy_with": 128,
+        "photo": 130,
+        "with": 127
       },
       "labels": {
         "kind": "aerial",
@@ -2250,10 +2300,10 @@
         "jpg": "labels/liege.jpg?v=c29e118e763b"
       },
       "pair": {
-        "proxy": 194,
-        "without": 187,
-        "with": 193,
-        "photo": 192
+        "proxy": 199,
+        "without": 192,
+        "with": 198,
+        "photo": 197
       },
       "scores": {
         "without": 40.88,
@@ -2274,11 +2324,11 @@
         "jpg": "labels/brussels.jpg?v=ba7517881298"
       },
       "pair": {
-        "proxy": 185,
-        "without": 184,
-        "with": 131,
-        "photo": 174,
-        "proxy_with": 181
+        "proxy": 190,
+        "without": 189,
+        "with": 136,
+        "photo": 179,
+        "proxy_with": 186
       },
       "scores": {
         "without": 40.11,
@@ -2298,32 +2348,32 @@
       "key": "eiffel",
       "model": "Gemini",
       "pair": [
-        156,
-        159
+        161,
+        164
       ]
     },
     {
       "key": "eiffel",
       "model": "GPT",
       "pair": [
-        156,
-        160
+        161,
+        165
       ]
     },
     {
       "key": "arc",
       "model": "Gemini",
       "pair": [
-        81,
-        84
+        86,
+        89
       ]
     },
     {
       "key": "sydney",
       "model": "Gemini",
       "pair": [
-        143,
-        145
+        82,
+        79
       ]
     }
   ]
